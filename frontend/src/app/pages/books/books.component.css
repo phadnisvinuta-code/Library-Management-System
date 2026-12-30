@@ -1,0 +1,198 @@
+.books-page {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #64748b;
+}
+
+.add-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background: #1d4ed8;
+}
+
+.search-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.search-section input,
+.search-section select {
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.search-section input {
+  flex: 1;
+}
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  overflow-x: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 15px;
+  font-size: 13px;
+}
+
+td {
+  padding: 20px 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.empty-message {
+  text-align: center;
+  color: #94a3b8;
+  padding: 40px;
+}
+
+@media (max-width: 650px) {
+  .page-header,
+  .search-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+.form-container {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-container h2 {
+  color: #172554;
+  margin-bottom: 20px;
+}
+
+.form-container form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.form-container input,
+.form-container select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-buttons {
+  grid-column: span 2;
+  display: flex;
+  gap: 12px;
+}
+
+.cancel-button {
+  background: #e2e8f0;
+  color: #172554;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 650px) {
+  .form-container form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-buttons {
+    grid-column: span 1;
+  }
+}
+.edit-button {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Google Books API panel */
+.google-books-panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 0 0 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+.google-books-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.google-books-heading h2 { margin: 0 0 6px; color: #172554; font-size: 20px; }
+.google-books-heading p, .api-help { color: #64748b; font-size: 13px; margin: 0 0 12px; }
+.api-badge { background: #e0f2fe; color: #075985; border-radius: 20px; padding: 6px 11px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.google-api-key-row, .google-search-row { display: flex; gap: 10px; margin-top: 12px; }
+.google-api-key-row input, .google-search-row input { flex: 1; min-width: 0; padding: 11px 13px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+.google-secondary-button, .google-search-button { border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; font-weight: 600; }
+.google-secondary-button { background: #e0e7ff; color: #3730a3; }
+.google-search-button { background: #0f766e; color: #fff; }
+.google-search-button:disabled { opacity: .6; cursor: wait; }
+.google-status { color: #b45309; font-size: 13px; margin: 12px 0 0; }
+.google-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 18px; }
+.google-book-card { display: flex; gap: 12px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; min-width: 0; }
+.google-book-card img { width: 65px; height: 95px; object-fit: contain; background: #f8fafc; }
+.google-book-info { min-width: 0; }
+.google-book-info h3 { margin: 0 0 8px; color: #1e293b; font-size: 15px; }
+.google-book-info p { margin: 4px 0; color: #475569; font-size: 12px; overflow-wrap: anywhere; }
+.google-book-info button { margin-top: 8px; font-size: 12px; }
+@media (max-width: 650px) { .google-api-key-row, .google-search-row { flex-direction: column; } .google-books-heading { align-items: flex-start; } }
